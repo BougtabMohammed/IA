@@ -6,9 +6,29 @@ dist/
 wheels/
 *.egg-info
 
-
+# Virtual environments
 .venv
+venv/
+env/
+
+# Environment variables (DO NOT COMMIT)
 .env
 app/.env
+
+# Cache files
+.ruff_cache/
+*.pyc
 __pycache__/
-*.venv
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
