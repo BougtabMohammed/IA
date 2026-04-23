@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 0 0% 3.6%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 3.6%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 3.6%;
+    --muted: 0 0% 96.1%;
+    --muted-foreground: 0 0% 45.1%;
+    --accent: 0 0% 9.0%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 89.8%;
+    --input: 0 0% 89.8%;
+    --primary: 0 0% 9.0%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 0 0% 96.1%;
+    --secondary-foreground: 0 0% 9.0%;
+    --ring: 0 0% 3.6%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 0 0% 3.6%;
+    --foreground: 0 0% 98%;
+    --card: 0 0% 3.6%;
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 3.6%;
+    --popover-foreground: 0 0% 98%;
+    --muted: 0 0% 14.9%;
+    --muted-foreground: 0 0% 63.9%;
+    --accent: 0 0% 98%;
+    --accent-foreground: 0 0% 9.0%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 3.6%;
+    --border: 0 0% 14.9%;
+    --input: 0 0% 14.9%;
+    --primary: 0 0% 98%;
+    --primary-foreground: 0 0% 9.0%;
+    --secondary: 0 0% 14.9%;
+    --secondary-foreground: 0 0% 98%;
+    --ring: 0 0% 83.3%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Markdown styling */
+.markdown {
+  @apply max-w-none;
+}
+
+.markdown h1 {
+  @apply text-3xl font-bold mt-6 mb-4 text-foreground;
+}
+
+.markdown h2 {
+  @apply text-2xl font-bold mt-5 mb-3 text-foreground;
+}
+
+.markdown h3 {
+  @apply text-xl font-bold mt-4 mb-2 text-foreground;
+}
+
+.markdown p {
+  @apply mb-4 text-foreground leading-relaxed;
+}
+
+.markdown ul {
+  @apply list-disc list-inside mb-4 space-y-2 text-foreground;
+}
+
+.markdown ol {
+  @apply list-decimal list-inside mb-4 space-y-2 text-foreground;
+}
+
+.markdown code {
+  @apply bg-muted px-2 py-1 rounded text-sm font-mono text-foreground;
+}
+
+.markdown pre {
+  @apply bg-muted p-4 rounded-lg overflow-x-auto mb-4 text-foreground;
+}
+
+.markdown blockquote {
+  @apply border-l-4 border-primary pl-4 italic my-4 text-muted-foreground;
+}
+
+.markdown a {
+  @apply text-primary hover:underline;
+}
+
+.markdown table {
+  @apply border-collapse border border-border mb-4;
+}
+
+.markdown th,
+.markdown td {
+  @apply border border-border px-4 py-2 text-left;
+}
+
+.markdown th {
+  @apply bg-muted font-semibold;
+}
