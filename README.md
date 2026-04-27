@@ -293,3 +293,6 @@ Response:
 - Add endpoint-level error normalization for cleaner UI messages
 - Add PDF report generation for simulation results
 - Integrate with Moroccan water authority APIs for real-time norms
+
+
+this modification qw
